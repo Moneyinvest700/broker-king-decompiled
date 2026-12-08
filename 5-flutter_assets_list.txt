@@ -1,0 +1,12 @@
+AssetManifest.bin
+FontManifest.json
+NOTICES.Z
+NativeAssetsManifest.json
+assets/images/app_icon.png
+assets/images/app_icon_padded.png
+assets/lottie-puzzle.lottie
+fonts/MaterialIcons-Regular.otf
+packages/cupertino_icons/assets/CupertinoIcons.ttf
+packages/flutter_map/lib/assets/flutter_map_logo.png
+shaders/ink_sparkle.frag
+shaders/stretch_effect.frag
