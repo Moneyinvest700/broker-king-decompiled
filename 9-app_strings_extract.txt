@@ -1,0 +1,293 @@
+1 deal
+4+ BHK
+ABOUT PROJECT
+ADDITIONAL NOTES
+ANALYZING MARKET DATA...
+APPROVED AMOUNT
+AREA_NOT_FOUND
+ASSIGN ROLE
+ASSIGNED LOCALITIES
+Accept Invitation
+Access Leadsr
+Add City
+Add Localityr
+Add any additional details about the property...
+Add any details that may help our team
+Additional notes (optional)
+Admins can manage members, settings, and view all workspace content.r
+Already Bought/Rented
+Any specific requirements or features...
+Any specific requirements or preferences?
+Are you sure you want to cancel the invitation for
+Are you sure you want to logout?
+Are you sure you want to unlock this?
+Assigned Localities
+Attempt to access variable that was not assigned a value.
+BHK Type
+BHK Type (Multiple)
+Background Download Completed for Project
+Background Download Failed for Project
+Background Download Rejected for Project
+BhkType.
+Brochure Details
+Brochure already cached for Project r
+Broker Name
+CANCEL
+COIN BALANCEr
+COINS
+CONFIRM LOCATION
+CREATE LEAD
+Cancel Invitation
+Carpet Area
+Carpet Area (sq. ft.)
+Carpet Area:
+Carpet area is required
+Client Type
+Client is closed
+Client name is required
+Closure call with mismatched arguments: function '
+Coins Credited
+Complete your professional identity to begin.
+Connecting to global network and computing optimal matches for your property...
+Could not launch WhatsApp for
+Could not launch phone dialer for
+Could not resolve this area. Try a more specific neighbourhood or pick a building.
+Current provider
+DIRECT INVENTORY
+DIRECT LEADSr
+DateTime_currentTimeMicros
+Decline this invitation and start fresh
+Direct Lead
+DirectDealsType.
+Download Brochure
+Downloading Brochure...
+Edit Profiler
+Enter your business credentials to complete registration.
+Error Fetching Dealsr
+Error Fetching Leadsr
+Error Fetching Projects
+Error downloading/sharing brochure: r
+Error fetching inventory
+Error fetching leadsr
+Error fetching project leadsr
+Expected Price
+FCM Background new_match received. Launching native Android Fullscreen Intent.
+FCM Background post_matches_ready received. Handling via native notification on Android.
+FCM: Cannot navigate to profile - context is null
+FCM: Handling post_matches_ready. data:
+FCM: Notification clicked, navigating to profile
+FCM: Skipping new_match - missing post_id or matched_post_idr
+FCM: Storing pending deep link for cold start/resumer
+FCM: Updating coin balance via loginProviderr
+Failed to accept invitation
+Failed to clear brochure cache:
+Failed to download brochure:
+Failed to fetch projects
+Failed to fetch team data
+Failed to launch WhatsApp (
+Failed to load project details
+Failed to persist pending brochure: r
+Failed to process pending brochures:
+Failed to request brochure
+Failed to unlock contact
+Failed to unlock post
+Fill in the primary details to anchor a new lead.
+Filter Leadsr
+Filter Listings
+Filter Projects
+FilterQuality.
+Filter_CreateZLibInflate
+FinalizerEntry
+Floor Plan
+Generating Brochure...
+Generation is taking longer than expected. You will receive a push notification shortly!
+Getting current working directory failed
+HomeScreen: Found pending deep link, processing...
+INSUFFICIENT_COINS
+Incorrect Requirement
+Insufficient Coins
+Invalid OTP
+Invitation for
+Invitation sent to
+Invite Team Member
+Invited by
+LEAD_ID:
+LaunchPhone
+Lead created successfully
+Leads for this Project
+Login as Broker
+MASTER PLAN
+MATCHES
+MATCHES FOR THIS POST
+MATCHING PARAMETERS...
+MY INVENTORYr
+MY LEADS
+Manage Team
+Master Plan
+Match Alert for
+MatchRefreshCoordinator: Failed to sync count for
+Matches Ready
+Matches are taking a bit longer than expected. We'll notify you when they are ready.r
+Max Budget
+Max Carpet Area
+Max price must be greater than or equal to min price.
+Member Settings
+Members can access projects and contribute but cannot manage billing or workspace settings.
+Min Budget
+Min Carpet Area
+Min Carpet Area (sq. ft.)
+NEW LOAN LEAD
+NEW MATCH ALERT
+Name of Client
+New Match
+New matches available for this post
+NextUserProfile
+No Loan Leads
+No Matches Found
+No Matching Project Leads
+No Matching Projectsr
+No Matching Results
+No Projects Found
+No assigned localities available for filtering.
+No localities assigned
+No team members found
+No unlocked direct leads yetr
+No unlocked inventory yet
+No unlocked project leads yet
+OPTIMIZING MATCHES...
+Opening match details...
+Operation already completed
+Orange Leaf Team
+PHONE NUMBERr
+PREFERRED LOCATIONS
+PROJECT LEAD FILTERSr
+PROJECT LEADS
+PROJECT REPRESENTATIVE
+PROPERTY TYPE
+Parking Requirement
+Parking Spaces
+ParkingType.r
+Pending Invitation
+Pending acceptance
+Phone Number of Client
+Phone not set
+Phone number is required
+Please enter a valid amount
+Please enter an amount
+Please enter loan amount
+Post Inventory
+Post Requirement
+PostSuccessScreen: _clearWaitingProviders. currentWaitingId:
+PostSuccessScreen: deferred clear. currentWaitingId:
+PreferredLaunchMode.r
+PriceUnit.
+Profile Setup
+Profile sync failed:
+Project Layout (PDF)r
+Project Leadr
+Project Location
+Property Details
+RENTED OUT
+REQUIRED LOAN AMOUNTr
+REQUIREMENT
+Remove Member
+Remove from Team
+Request cancelled
+Required Loan Amountr
+Resolving area...
+Role Management
+SCANNING INVENTORY...
+SEARCH RESULTS
+SEND INVITATION
+SUBSCRIPTION REQUIRED
+SYNCHRONIZING WITH BROKERS...
+Search Localities
+Search Web
+Search building namer
+Search for a locality
+Search for a locality...
+Search for localities...
+Search for places...r
+Search office building...
+SearchWeb.invoke
+Send brochure to other apps
+Share Brochure
+Share File
+ShareResult(raw:
+ShareResultStatus.
+StackTrace_current
+Subscription passed to TLS upgrade is pausedr
+System.initializationComplete
+Tap to view matches for your post
+Team Invite
+TeamRole.
+TeamStatus.
+TextLeadingDistribution.
+The app requested a view, but the platform did not provide one.
+The capacity of the
+There are no active projects listed at the moment. Please check back later.
+Try adjusting or clearing your filters to see more project leads.
+Try adjusting or clearing your filters to see more projects.r
+Try adjusting or clearing your filters to see more results.
+UNLOCK
+UNLOCK (
+UNLOCK FOR FREE
+UNLOCKS LEFT
+Unable to load master plan
+Unable to open master plan
+Unknown Broker
+Unlock Contact
+Verify & Login
+Verify Phoner
+View Brochure
+View Master Plan
+YOUR COIN BALANCE
+You do not have access to direct inventory. Please contact your RM.
+You don't have enough coins to unlock this contact. Please contact your RM to add more.
+You don't have enough coins. Please contact your RM to add more.
+You haven't added any loan leads yet. Anchor a new lead to get started.
+access to direct inventory
+areaName
+called ProviderSubscription.read on a subscription that was closed
+cancelOperation:
+clientType
+coins to see contact details?
+contains no elements matching
+directLead
+directOwner
+doNotPop
+does not match
+encryptedSharedPreferences
+from the team?
+has been removed from the team.
+iosClientId
+isCurrent
+localityId
+matching your requirement
+notPasteabler
+notificationCenter
+onTapCancel
+parentScope
+parts must not have leading zeros
+play area
+postureFlat
+projectId
+projectLead
+providesAppNotificationSettings
+rejectCallFollowing
+request cancelled
+resolveCallFollowingr
+scrollInertiaCancel
+searchWeb
+sharedPreferencesName
+shift-amount must be positive
+webSearch
+while attaching the text input client
+while detaching the text input client
+while dispatching notifications for r
+while handling pending events
+while hiding the text input client
+while notifying listeners for
+while notifying status listeners for
+while showing the text input client
+with matching arguments
